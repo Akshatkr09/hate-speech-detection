@@ -1,0 +1,7 @@
+streamlit
+soundfile
+SpeechRecognition
+transformers
+torch
+matplotlib
+numpy
